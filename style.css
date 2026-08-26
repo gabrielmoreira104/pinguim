@@ -1,0 +1,21 @@
+rodape>
+    <p><strong>Segurança Digital para a Melhor Idade</strong></p>
+    <p>Este guia é informativo. Nunca compartilhe sua senha com estranhos.</p>
+</rodape>
+<footer>
+    <p><strong>Segurança Digital para a Melhor Idade</strong></p>
+    <p>Este guia é informativo. Nunca compartilhe sua senha com estranhos.</p>
+<rodape {
+    display: block;
+    background: var(--primaria);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+footer {
+    display: block;
+    background: var(--primaria);
+    color: white;
+    text-align: center;
+    padding:
